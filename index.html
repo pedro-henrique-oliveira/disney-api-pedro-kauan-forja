@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>teste6</title>
+  </head>
+
+<style>
+  .container {
+    width: 100px;
+    position: relative;
+    height: 100px;
+    perspective: 20000px;
+    margin: 50px;
+  }
+
+  .icon-3d {
+    width: 150px;
+    height: 200px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: absolute;
+    transform-style: preserve-3d; 
+    transform: rotateY(60deg); 
+    transition: transform 0.5s ease; 
+  }
+
+  .icon-3d:hover {
+    transform: rotateY(2deg); 
+  }
+
+  .icon-3d::before, .icon-3d::after {
+    content: 'API';
+    color: azure;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url('disney-plus.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+
+  .icon-3d::.before {
+    transform: translateZ(10px);
+  }
+
+  .icon-3d::after {
+    transform: translateZ(-1.6px); 
+  }
+
+</style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="icon-3d"></div>
+  </div>
+
+</body>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

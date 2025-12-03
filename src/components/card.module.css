@@ -1,0 +1,38 @@
+.cardBackground{
+    justify-content: center;
+    align-items: center;
+    width: 330px;
+    gap: 20px;
+    color: #000000;
+    border: 2px solid;
+    border-radius: 10px;
+    transition: all 300ms ease-in-out;   
+    background-color: #3f3bf770
+
+    
+}
+
+.cardBackground:hover{
+    
+    transform:  scale(1.07) ;
+    filter: blur(0px);
+    transition: all 600ms ease-in-out;
+}
+
+.cardImage{
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 270px; 
+}
+
+.cardBackground:hover .cardImage{
+    border-radius: 10px;
+    filter: grayscale(0);
+}
+
+.cardName{
+    justify-content: center;
+    align-items: center;
+}
